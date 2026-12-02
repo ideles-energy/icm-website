@@ -2689,3 +2689,6 @@ header.nav .logo .logo-icon-light{display:none !important}
 .co-team-pl .member-next:hover{border-color:#274A51;box-shadow:none}
 .co-team-pl .member-next .ph-next{display:grid;place-items:center;width:100%;aspect-ratio:14/15;border-radius:14px;background:#E6F0F2;color:#274A51;border:0}
 .co-team-pl .member-next b{color:#274A51}
+
+/* v130 Footer legal lines smaller, as in the Salt & Chalk design */
+footer .f-legal, footer .f-legal p, footer .f-legal a { font-size: 10.5px !important; font-weight: 500; line-height: 1.5; }
