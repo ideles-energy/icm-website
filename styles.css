@@ -1395,7 +1395,7 @@ a.member:hover b { text-decoration: underline; text-underline-offset: 4px; }
 
 /* v38 header turns light over light sections */
 .logo-on-light{display:none !important}
-body.nav-light.nav-fixed header.nav{background:rgba(242,248,249,.96);border-bottom:1px solid rgba(39,74,81,.15);color:#274A51}
+body.nav-light.nav-fixed header.nav{background:#F2F8F9;border-bottom:1px solid rgba(39,74,81,.15);color:#274A51}
 body.nav-light.nav-fixed header.nav .logo-on-dark{display:none !important}
 body.nav-light.nav-fixed header.nav .logo-on-light{display:block !important}
 body.nav-light.nav-fixed header.nav .nav-links a:not(.btn){color:#274A51}
