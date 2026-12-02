@@ -2692,3 +2692,10 @@ header.nav .logo .logo-icon-light{display:none !important}
 
 /* v130 Footer legal lines smaller, as in the Salt & Chalk design */
 footer .f-legal, footer .f-legal p, footer .f-legal a { font-size: 10.5px !important; font-weight: 500; line-height: 1.5; }
+
+/* v131 Solutions hero: veins image as full-width background (left to right) */
+.hero-shell:has(.sol-hero2){background:linear-gradient(90deg,rgba(4,13,31,.55) 0%,rgba(4,13,31,.2) 50%,rgba(4,13,31,0) 100%),#040D1F url(/assets/img/solutions-veins-bright.jpg) center/cover no-repeat !important}
+.sol-hero2 .sh-r{display:none !important}
+.sol-hero2{grid-template-columns:minmax(0,1fr) !important;padding:96px 0 120px !important}
+.sol-hero2 .sh-l{max-width:640px}
+@media (max-width:860px){.sol-hero2{padding:48px 0 72px !important}}
