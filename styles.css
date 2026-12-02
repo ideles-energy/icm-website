@@ -1395,7 +1395,7 @@ a.member:hover b { text-decoration: underline; text-underline-offset: 4px; }
 
 /* v38 header turns light over light sections */
 .logo-on-light{display:none !important}
-body.nav-light.nav-fixed header.nav{background:rgba(242,248,249,.96);border-bottom:1px solid rgba(39,74,81,.15);color:#274A51}
+body.nav-light.nav-fixed header.nav{background:#F2F8F9;border-bottom:1px solid rgba(39,74,81,.15);color:#274A51}
 body.nav-light.nav-fixed header.nav .logo-on-dark{display:none !important}
 body.nav-light.nav-fixed header.nav .logo-on-light{display:block !important}
 body.nav-light.nav-fixed header.nav .nav-links a:not(.btn){color:#274A51}
@@ -2675,3 +2675,27 @@ header.nav .logo .logo-icon-light{display:none !important}
 .faq-all[open] > summary::after{content:"" !important;transform:rotate(180deg)}
 .faq-sec .faq details p,.faq-sec .faq details ul{max-width:1040px !important}
 .faq-all > summary .eyebrow{display:block;margin-bottom:8px}
+
+/* v127 Team CTA: Dark Slate Grey button */
+.btn-slate{background:#274A51;color:#F2F8F9}
+.btn-slate:hover{background:#1D3A40;color:#F2F8F9}
+
+/* v128 Company hero photo: shorter (approx. 10:3) */
+.page-hero .co-img{aspect-ratio:10/3;object-position:center 62%}
+@media (max-width:700px){.page-hero .co-img{aspect-ratio:16/9}}
+
+/* v129 Team: 3 + 2 cards with an open spot for the next hire */
+.co-team-pl .member-next{border:1.5px dashed #9FB6BA;background:transparent;color:#274A51}
+.co-team-pl .member-next:hover{border-color:#274A51;box-shadow:none}
+.co-team-pl .member-next .ph-next{display:grid;place-items:center;width:100%;aspect-ratio:14/15;border-radius:14px;background:#E6F0F2;color:#274A51;border:0}
+.co-team-pl .member-next b{color:#274A51}
+
+/* v130 Footer legal lines smaller, as in the Salt & Chalk design */
+footer .f-legal, footer .f-legal p, footer .f-legal a { font-size: 10.5px !important; font-weight: 500; line-height: 1.5; }
+
+/* v131 Solutions hero: veins image as full-width background (left to right) */
+.hero-shell:has(.sol-hero2){background:linear-gradient(90deg,rgba(4,13,31,.55) 0%,rgba(4,13,31,.2) 50%,rgba(4,13,31,0) 100%),#040D1F url(/assets/img/solutions-veins-bright.jpg) center/cover no-repeat !important}
+.sol-hero2 .sh-r{display:none !important}
+.sol-hero2{grid-template-columns:minmax(0,1fr) !important;padding:96px 0 120px !important}
+.sol-hero2 .sh-l{max-width:640px}
+@media (max-width:860px){.sol-hero2{padding:48px 0 72px !important}}

@@ -519,8 +519,7 @@ ANALYST_V2 = role_v2('BESS Analyst',
     'Full-time or part-time (minimum 3 days a week). Based in Amsterdam, with a flexible start date. You report to the founder and work with our software developers and seasoned traders.')
 
 OPEN_APP = f'''      <details class="co-role co-open" name="roles"><summary><b>Open application</b><em>Amsterdam</em><i class="co-pm" aria-hidden="true"></i></summary><div class="co-body co-open-body">
-        <div><p>Are you convinced you can make our team stronger, but don’t see a role that fits?</p>
-          <p>You’re welcome to submit an open application with your CV and what you would add to the ICM, either through the button below or by email to <a href="mailto:careers@icm.energy">careers@icm.energy</a>.</p>
+        <div><p>You’re welcome to submit an open application. Please include your CV and a few sentences on what you would contribute to the ICM, either through the button below or by email to <a href="mailto:careers@icm.energy">careers@icm.energy</a>.</p>
           <a class="btn btn-dark" href="{APPLY_URL}" target="_blank" rel="noopener">Apply</a></div>
       </div></details>'''
 ROLE_PREVIEW = True  # roles v2 approved 27 Oct 2026
@@ -540,28 +539,32 @@ def company(t):
     <p class="co-label">Who we are</p>
     <div>
       <p>The ICM serves those who add capacity to the grid, but are in the dark about their potential.</p>
-      <p>Greater transparency strengthens the grid. It rewards optimizers that perform, makes batteries easier to finance and gives system operators access to more reliable flexible capacity.</p>
-      <p>Independence is central to how we work. We do not own, install or optimize batteries, so we have no stake in any outcome other than our clients’ results. We show clients how far their battery is from its full potential, and help them capture the rest.</p>
+      <p>Batteries are being built at record pace, yet owners can’t see what their assets should earn, optimizer contracts lock them in, and switching is costly and risky.</p>
+      <p>Greater transparency strengthens the grid. It rewards optimizers that perform, makes batteries easier to finance and gives system operators access to more reliable capacity.</p>
+      <p>Independence is central to how we work. We do not own, install or optimize batteries, so we have no stake in any outcome other than our clients’ results.</p>
       <a class="btn btn-lilac" href="/talk-to-us/">Talk to us</a>
     </div>
   </div>
 </section>
-{'<section class="co-story" id="story"><div class="wrap"><div class="co-story-grid"><div><span class="eyebrow">Our story</span><h2>How the ICM started</h2><div class="story-txt"><p>Battery storage is becoming a cornerstone of a resilient power grid. Batteries store surplus solar and wind power, relieve congestion and help keep grid frequency at 50 Hz.</p><p>By 2030, the Netherlands is projected to reach ~25 GWh, an eightfold increase from the 3 GWh installed at the end of 2025.</p><p>Yet, for most, battery revenues are a black box, and so is the route to a better optimizer: there is no objective information on which optimizers exist, what their track record is or how they could perform on your site.</p><p>The ICM was founded in Amsterdam in March 2026 to close this information gap.</p><p class="story-src-line">Sources: <a href="https://www.ees-europe.com/publications/european-market-outlook-for-battery-storage-2026" target="_blank" rel="noopener">SolarPower Europe, European Market Outlook for Battery Storage</a>; <a href="https://taiyangnews.info/storage/europe-battery-storage-capacity-exceeds-100-gwh" target="_blank" rel="noopener">TaiyangNews, Europe’s battery storage capacity exceeds 100 GWh</a>.</p></div></div><div><span class="eyebrow">Our advisors</span>' + ADVISORS_HTML + '<span class="eyebrow sup-eb">Our supporters</span><div class="sup-tiles"><a class="sup-tile" href="https://www.noord-holland.nl/Producten_op_alfabet/MKB_innovatiestimulering_topsectoren_MIT_Noord_Holland_Haalbaarheidsproject_subsidie" target="_blank" rel="noopener" aria-label="MIT feasibility grant from the Province of Noord-Holland"><span class="sup-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span><img src="/assets/img/provincie-noord-holland.png" alt="Province of Noord-Holland" width="1188" height="236" loading="lazy"><small>MIT feasibility grant</small></a></div></div></div></div></section>' if COMPANY_STORY else ''}
+{'<section class="co-story" id="story"><div class="wrap"><div class="co-story-grid"><div><span class="eyebrow">Our story</span><div class="story-txt"><p>Battery storage is becoming a cornerstone of a resilient power grid. Batteries store surplus solar and wind power, relieve congestion and help keep grid frequency at 50 Hz.</p><p>By 2030, the Netherlands is projected to reach ~25 GWh, an 8x increase from the ~3 GWh installed today. Most capacity will be installed to lower an energy bill, electrify operations and monetize the ever volatile prices.</p><p>Yet, the battery business case is a black box. There is no objective information on how well assets will, are or could be performing. What is our real/expected net profit, and what can we do to earn more?</p><p>The ICM was founded in March 2026 to close this information gap. In October 2026, the first assets came under our management. With that trust, we continue.</p><p class="story-src-line">Sources: <a href="https://www.ees-europe.com/publications/european-market-outlook-for-battery-storage-2026" target="_blank" rel="noopener">SolarPower Europe, European Market Outlook for Battery Storage</a>; <a href="https://taiyangnews.info/storage/europe-battery-storage-capacity-exceeds-100-gwh" target="_blank" rel="noopener">TaiyangNews, Europe’s battery storage capacity exceeds 100 GWh</a>.</p></div></div><div><span class="eyebrow">Our advisors</span>' + ADVISORS_HTML + '</div></div></div></section>' if COMPANY_STORY else ''}
 <section class="co-team co-team-pl">
   <div class="wrap">
     <p class="co-label dark-t">The team</p>
-    <div class="team">
-      <a class="member" href="https://www.linkedin.com/in/idel%C3%A8s-kaandorp/" target="_blank" rel="noopener"><img class="ph" src="/assets/team-ideles.jpg" alt="Idelès Kaandorp" width="600" height="600" loading="lazy"><b>Idelès Kaandorp</b><span class="m-bio">Founder. Leads the ICM’s work on transparency in the BESS market. Trained as a mathematician, she holds an MBA from Harvard Business School and served energy clients as an Engagement Manager at McKinsey.</span></a>
-      <a class="member" href="https://www.linkedin.com/in/edo-rivai-78b66a17/" target="_blank" rel="noopener"><img class="ph" src="/assets/team-edo.jpg" alt="Edo Rivai" width="512" height="512" loading="lazy"><b>Edo Rivai</b><span class="m-bio">Senior Software Developer. Responsible for platform design, integrations and infrastructure. Previously Staff Software Engineer at Spot AI, a provider of intelligent security cameras.</span></a>
-      <a class="member" href="https://www.linkedin.com/in/jesse-h-willis/" target="_blank" rel="noopener"><img class="ph" src="/assets/team-jesse.jpg" alt="Jesse Willis" width="600" height="720" loading="lazy"><b>Jesse Willis</b><span class="m-bio">Project Engineer. Translates each site’s dispatch constraints into tailored analysis for clients. Studied Industrial Design Engineering at TU Delft and founded Everlab to build products from scratch.</span></a>
+    <div class="team team-5">
+      <a class="member" href="https://www.linkedin.com/in/idel%C3%A8s-kaandorp/" target="_blank" rel="noopener"><img class="ph" src="/assets/team-ideles.jpg" alt="Idelès Kaandorp" width="560" height="600" loading="lazy"><b>Idelès Kaandorp</b><span class="m-bio">Founder. Leads the ICM’s work on transparency in the BESS market. Trained as a mathematician, she holds an MBA from Harvard Business School and served energy clients as an Engagement Manager at McKinsey.</span></a>
+      <a class="member" href="https://www.linkedin.com/in/kszoer/" target="_blank" rel="noopener"><img class="ph" src="/assets/team-sikko.jpg" alt="Sikko Zoer" width="560" height="600" loading="lazy"><b>Sikko Zoer</b><span class="m-bio">Project Lead. Translates our unique challenges of our clients into meaningful product features for our AI-native platform to build. Formerly the IT Project lead at PowerHouse Energy Platform and product owner at various BSPs in the Netherlands.</span></a>
+      <a class="member" href="https://www.linkedin.com/in/edo-rivai-78b66a17/" target="_blank" rel="noopener"><img class="ph" src="/assets/team-edo.jpg" alt="Edo Rivai" width="560" height="600" loading="lazy"><b>Edo Rivai</b><span class="m-bio">Senior Software Developer. Owns platform design, (API) integrations and the underlying infrastructure. Based in Vienna, he combines this with his role as Staff Software Engineer at Spot AI, a provider of intelligent security cameras.</span></a>
+      <a class="member" href="https://www.linkedin.com/in/robert-vrees/" target="_blank" rel="noopener"><img class="ph" src="/assets/team-robert.jpg" alt="Robert Vrees" width="560" height="600" loading="lazy"><b>Robert Vrees</b><span class="m-bio">Product Lead. Evolves the calculation engine that is behind our backtests and forecasts. Spent a decade in the European flex markets as IBM Consultant and Product lead at Philips, Rodeo and Quatt.</span></a>
+      <a class="member" href="https://www.linkedin.com/in/ferry-k%C3%B6hne-3a5527384/" target="_blank" rel="noopener"><img class="ph" src="/assets/team-ferry.jpg" alt="" width="600" height="600" loading="lazy"><b>Ferry Köhne</b><span class="m-bio">Advisor. Brings over 25 years of experience in energy portfolio management and short-term power trading. He owns and manages his own trading business, next to modelling expected BESS revenues for the ICM.</span></a>
+      <a class="member member-next" href="#careers"><span class="ph ph-next" aria-hidden="true"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span><b>Your name here</b><span class="m-bio">We are growing the team. See our open roles below.</span></a>
     </div>
-    <div class="team-cta"><a class="btn btn-lilac" href="/talk-to-us/">Talk to us</a></div>
+    <div class="team-cta"><a class="btn btn-slate" href="/talk-to-us/">Talk to us</a></div>
   </div>
 </section>
 <section class="co-careers" id="careers">
   <div class="wrap">
     <p class="co-label dark-t">Open roles</p>
-    <h2 class="co-big">Tap into the full potential of European batteries<span>Do work that matters, with people who care.</span></h2>
+    <h2 class="co-big">Tap the full potential of European batteries<span>Do work that matters, with people who care.</span></h2>
     <hr>
     <div class="co-acc">
 {rows}
@@ -1219,7 +1222,7 @@ def talk_proof(v):
     elif v == 'D':
         inner = '''<div><h2>What you can expect from us</h2><ul class="tp-list"><li><b>Independent.</b> We do not own, install or optimize.</li><li><b>No obligation.</b> A 45-minute call about your context and objectives.</li><li><b>Then a full proposal.</b> You decide what to do next.</li></ul></div>'''
     else:
-        inner = '''<img class="tp-face" src="/assets/team-ideles.jpg" alt="Idelès Kaandorp" width="600" height="600" loading="lazy">
+        inner = '''<img class="tp-face" src="/assets/team-ideles.jpg" alt="Idelès Kaandorp" width="560" height="600" loading="lazy">
       <div><h2>You talk to the founder</h2><p>Idelès Kaandorp, founder of the ICM, walks through your context and objectives with you. Afterwards you receive a full proposal.</p></div>'''
     return f'''<section class="dark talk-proof"><div class="wrap"><div class="tp-card tp-{v}">
       {inner}
