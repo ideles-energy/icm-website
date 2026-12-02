@@ -2679,3 +2679,7 @@ header.nav .logo .logo-icon-light{display:none !important}
 /* v127 Team CTA: Dark Slate Grey button */
 .btn-slate{background:#274A51;color:#F2F8F9}
 .btn-slate:hover{background:#1D3A40;color:#F2F8F9}
+
+/* v128 Company hero photo: shorter (approx. 10:3) */
+.page-hero .co-img{aspect-ratio:10/3}
+@media (max-width:700px){.page-hero .co-img{aspect-ratio:16/9}}
