@@ -519,8 +519,7 @@ ANALYST_V2 = role_v2('BESS Analyst',
     'Full-time or part-time (minimum 3 days a week). Based in Amsterdam, with a flexible start date. You report to the founder and work with our software developers and seasoned traders.')
 
 OPEN_APP = f'''      <details class="co-role co-open" name="roles"><summary><b>Open application</b><em>Amsterdam</em><i class="co-pm" aria-hidden="true"></i></summary><div class="co-body co-open-body">
-        <div><p>Are you convinced you can make our team stronger, but don’t see a role that fits?</p>
-          <p>You’re welcome to submit an open application with your CV and what you would add to the ICM, either through the button below or by email to <a href="mailto:careers@icm.energy">careers@icm.energy</a>.</p>
+        <div><p>You’re welcome to submit an open application. Please include your CV and a few sentences on what you would contribute to the ICM, either through the button below or by email to <a href="mailto:careers@icm.energy">careers@icm.energy</a>.</p>
           <a class="btn btn-dark" href="{APPLY_URL}" target="_blank" rel="noopener">Apply</a></div>
       </div></details>'''
 ROLE_PREVIEW = True  # roles v2 approved 27 Oct 2026
@@ -541,7 +540,7 @@ def company(t):
     <div>
       <p>The ICM serves those who add capacity to the grid, but are in the dark about their potential.</p>
       <p>Greater transparency strengthens the grid. It rewards optimizers that perform, makes batteries easier to finance and gives system operators access to more reliable flexible capacity.</p>
-      <p>Independence is central to how we work. We do not own, install or optimize batteries, so we have no stake in any outcome other than our clients’ results. We show clients how far their battery is from its full potential, and help them capture the rest.</p>
+      <p>Independence is central to how we work. We do not own, install or optimize batteries, so we have no stake in any outcome other than our clients’ results.</p>
       <a class="btn btn-lilac" href="/talk-to-us/">Talk to us</a>
     </div>
   </div>
@@ -555,13 +554,13 @@ def company(t):
       <a class="member" href="https://www.linkedin.com/in/edo-rivai-78b66a17/" target="_blank" rel="noopener"><img class="ph" src="/assets/team-edo.jpg" alt="Edo Rivai" width="512" height="512" loading="lazy"><b>Edo Rivai</b><span class="m-bio">Senior Software Developer. Responsible for platform design, integrations and infrastructure. Previously Staff Software Engineer at Spot AI, a provider of intelligent security cameras.</span></a>
       <a class="member" href="https://www.linkedin.com/in/jesse-h-willis/" target="_blank" rel="noopener"><img class="ph" src="/assets/team-jesse.jpg" alt="Jesse Willis" width="600" height="720" loading="lazy"><b>Jesse Willis</b><span class="m-bio">Project Engineer. Translates each site’s dispatch constraints into tailored analysis for clients. Studied Industrial Design Engineering at TU Delft and founded Everlab to build products from scratch.</span></a>
     </div>
-    <div class="team-cta"><a class="btn btn-lilac" href="/talk-to-us/">Talk to us</a></div>
+    <div class="team-cta"><a class="btn btn-slate" href="/talk-to-us/">Talk to us</a></div>
   </div>
 </section>
 <section class="co-careers" id="careers">
   <div class="wrap">
     <p class="co-label dark-t">Open roles</p>
-    <h2 class="co-big">Tap into the full potential of European batteries<span>Do work that matters, with people who care.</span></h2>
+    <h2 class="co-big">Tap the full potential of European batteries<span>Do work that matters, with people who care.</span></h2>
     <hr>
     <div class="co-acc">
 {rows}
