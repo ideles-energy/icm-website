@@ -2681,7 +2681,7 @@ header.nav .logo .logo-icon-light{display:none !important}
 .btn-slate:hover{background:#1D3A40;color:#F2F8F9}
 
 /* v128 Company hero photo: shorter (approx. 10:3) */
-.page-hero .co-img{aspect-ratio:10/3}
+.page-hero .co-img{aspect-ratio:10/3;object-position:center 62%}
 @media (max-width:700px){.page-hero .co-img{aspect-ratio:16/9}}
 
 /* v129 Team: 3 + 2 cards with an open spot for the next hire */
