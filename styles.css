@@ -2683,3 +2683,9 @@ header.nav .logo .logo-icon-light{display:none !important}
 /* v128 Company hero photo: shorter (approx. 10:3) */
 .page-hero .co-img{aspect-ratio:10/3}
 @media (max-width:700px){.page-hero .co-img{aspect-ratio:16/9}}
+
+/* v129 Team: 3 + 2 cards with an open spot for the next hire */
+.co-team-pl .member-next{border:1.5px dashed #9FB6BA;background:transparent;color:#274A51}
+.co-team-pl .member-next:hover{border-color:#274A51;box-shadow:none}
+.co-team-pl .member-next .ph-next{display:grid;place-items:center;width:100%;aspect-ratio:14/15;border-radius:14px;background:#E6F0F2;color:#274A51;border:0}
+.co-team-pl .member-next b{color:#274A51}
