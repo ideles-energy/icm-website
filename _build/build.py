@@ -540,7 +540,7 @@ def company(t):
     <div>
       <p>The ICM serves those who add capacity to the grid, but are in the dark about their potential.</p>
       <p>Batteries are being built at record pace, yet owners can’t see what their assets should earn, optimizer contracts lock them in, and switching is costly and risky.</p>
-      <p>Greater transparency strengthens the grid. It rewards optimizers that perform, makes batteries easier to finance and gives system operators access to more reliable flexible capacity.</p>
+      <p>Greater transparency strengthens the grid. It rewards optimizers that perform, makes batteries easier to finance and gives system operators access to more reliable capacity.</p>
       <p>Independence is central to how we work. We do not own, install or optimize batteries, so we have no stake in any outcome other than our clients’ results.</p>
       <a class="btn btn-lilac" href="/talk-to-us/">Talk to us</a>
     </div>
